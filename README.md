@@ -1,30 +1,20 @@
-### 👋 Welcome to my Github Profile
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="experiments/nfo/hparadiz-still.svg">
+  <img src="experiments/nfo/hparadiz.svg" width="632" alt="Henry Paradiz — HPARADIZ.NFO. SRE at Etsy, building Artemis Base, Navi, Linux tools, and Divergence. Ornate character art surrounds an animated abstract form.">
+</picture>
 
-[![Linkedin Badge](https://img.shields.io/badge/-henryparadiz-blue?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/henryparadiz/)](https://www.linkedin.com/in/henryparadiz/)
-[![Website Badge](https://img.shields.io/badge/-technex.us-000000?style=flat&logo=Google-Chrome&logoColor=white&link=https://technex.us)](https://technex.us)
-[![Gmail Badge](https://img.shields.io/badge/-henry.paradiz@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:henry.paradiz@gmail.com)](mailto:henry.paradiz@gmail.com)
+[Blog](https://technex.us) · [LinkedIn](https://www.linkedin.com/in/henryparadiz/) · [NFO](experiments/nfo/hparadiz.nfo) · [Text](experiments/nfo/hparadiz.txt)
 
-I currently reside in Los Angeles, California
+<details>
+<summary>About / current projects</summary>
 
-I am a Software and DevOps Engineer with a background in high throughput, high availability systems.
+I'm Henry Paradiz, aka Aku. I'm a software engineer and SRE at Etsy, based in Southern California. I run Gentoo with KDE Plasma and like making my computers do exactly what I want.
 
-I specialize in automation, testing, containerization, authentication, security, data optimization, api integrations, job management, and ORM design.
+- **Artemis Base:** a lunar base simulation with real terrain data, lighting, landers, rovers, and construction.
+- **Navi:** experiments in persistent memory, embodiment, perception, motion, and voice. [Navi-Brain](https://github.com/hparadiz/Navi-Brain) is the memory side.
+- **Linux tools and hardware:** [evemon](https://github.com/hparadiz/evemon), [eBPF output capture](https://github.com/hparadiz/bpf_write_monitor), and [phone approval for kdesu](https://github.com/hparadiz/kdesu-android-biometric-auth), alongside kernel, KDE, firmware, and radio experiments.
+- **[Divergence](https://github.com/Divergence/framework):** the PHP framework and ORM behind my blog.
 
-I am the maintainer of the [PHP framework Divergence](https://github.com/Divergence/framework).
+I write about these projects at [Tech Nexus](https://technex.us). [The Joy in Building](https://technex.us/2026/08/the-joy-in-building/) is a good place to start.
 
----
-### Primary Desktop
-![Gentoo](https://img.shields.io/badge/Gentoo-54487A?style=for-the-badge&logo=gentoo&logoColor=white)
-
-### Laptop
-![MBA 2023](https://img.shields.io/badge/Apple-MacBook_Air_2023-333333?style=for-the-badge&logo=apple&logoColor=white)
-
----
-
-## DevOps
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Gentoo](https://img.shields.io/badge/Gentoo-54487A?style=for-the-badge&logo=gentoo&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Fedora](https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white)
-![MacOS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+</details>
