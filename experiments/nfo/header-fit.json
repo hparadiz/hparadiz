@@ -1,0 +1,18 @@
+{
+  "source": "tribal-reference.png",
+  "source_crop": [
+    49,
+    16,
+    1005,
+    200
+  ],
+  "source_scale": 0.6610878661087866,
+  "cell": [
+    4,
+    8
+  ],
+  "size": [
+    632,
+    128
+  ]
+}
